@@ -1,0 +1,60 @@
+[
+ {
+  "model": "Linear Regression",
+  "train_rmse": 68627.87390018743,
+  "cv_rmse_mean": 69104.07998247063,
+  "cv_rmse_std": 2880.328209818062,
+  "test_rmse": 66913.4419132093,
+  "test_mae": 49234.73616908931,
+  "test_r2": 0.656459976479592,
+  "ci_low": 64745.05883062249,
+  "ci_high": 69013.72888320194,
+  "fit_seconds": 0.003899097442626953,
+  "best_params": null
+ },
+ {
+  "model": "Decision Tree",
+  "train_rmse": 0.0,
+  "cv_rmse_mean": 71629.89009727491,
+  "cv_rmse_std": 2914.035468468928,
+  "test_rmse": 69364.95060877189,
+  "test_mae": 45040.47189922481,
+  "test_r2": 0.6308262915707258,
+  "ci_low": 66578.26631686786,
+  "ci_high": 72043.92549101518,
+  "fit_seconds": 0.1500082015991211,
+  "best_params": null
+ },
+ {
+  "model": "Random Forest (GridSearch)",
+  "train_rmse": 19204.663429077467,
+  "cv_rmse_mean": 49578.55182324234,
+  "cv_rmse_std": 1853.6886477910875,
+  "test_rmse": 47873.26095812988,
+  "test_mae": 31811.149475129198,
+  "test_r2": 0.8241523278259953,
+  "ci_low": 45893.360828285535,
+  "ci_high": 49774.46796717361,
+  "fit_seconds": 7.123532056808472,
+  "best_params": {
+   "max_features": 8,
+   "n_estimators": 30
+  }
+ },
+ {
+  "model": "SVR (RandomizedSearch)",
+  "train_rmse": 70255.94966412958,
+  "cv_rmse_mean": 70358.45913215615,
+  "cv_rmse_std": 3259.3374595497685,
+  "test_rmse": 68366.37051774407,
+  "test_mae": 47809.46282579906,
+  "test_r2": 0.6413790553782,
+  "ci_low": 65944.63569648995,
+  "ci_high": 70705.20672762477,
+  "fit_seconds": 65.7705979347229,
+  "best_params": {
+   "kernel": "linear",
+   "C": 1000
+  }
+ }
+]
